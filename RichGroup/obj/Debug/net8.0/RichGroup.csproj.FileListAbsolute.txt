@@ -1,0 +1,63 @@
+D:\RichGroup\RichGroup\bin\Debug\net8.0\appsettings.Development.json
+D:\RichGroup\RichGroup\bin\Debug\net8.0\appsettings.json
+D:\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.staticwebassets.runtime.json
+D:\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.staticwebassets.endpoints.json
+D:\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.exe
+D:\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.deps.json
+D:\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.runtimeconfig.json
+D:\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.dll
+D:\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.pdb
+D:\RichGroup\RichGroup\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.GeneratedMSBuildEditorConfig.editorconfig
+D:\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.AssemblyInfoInputs.cache
+D:\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.AssemblyInfo.cs
+D:\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.csproj.CoreCompileInputs.cache
+D:\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.MvcApplicationPartsAssemblyInfo.cache
+D:\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.RazorAssemblyInfo.cache
+D:\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.RazorAssemblyInfo.cs
+D:\RichGroup\RichGroup\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\RichGroup\RichGroup\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\RichGroup\RichGroup\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\RichGroup\RichGroup\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\RichGroup\RichGroup\obj\Debug\net8.0\scopedcss\bundle\RichGroup.styles.css
+D:\RichGroup\RichGroup\obj\Debug\net8.0\scopedcss\projectbundle\RichGroup.bundle.scp.css
+D:\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets.build.json
+D:\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets.development.json
+D:\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.dll
+D:\RichGroup\RichGroup\obj\Debug\net8.0\refint\RichGroup.dll
+D:\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.pdb
+D:\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.genruntimeconfig.cache
+D:\RichGroup\RichGroup\obj\Debug\net8.0\ref\RichGroup.dll
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\bin\Debug\net8.0\appsettings.json
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.staticwebassets.runtime.json
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.exe
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.deps.json
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.runtimeconfig.json
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.dll
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\bin\Debug\net8.0\RichGroup.pdb
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.AssemblyInfoInputs.cache
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.AssemblyInfo.cs
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.csproj.CoreCompileInputs.cache
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.RazorAssemblyInfo.cache
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.RazorAssemblyInfo.cs
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets\msbuild.RichGroup.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets\msbuild.build.RichGroup.props
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.RichGroup.props
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.RichGroup.props
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\scopedcss\bundle\RichGroup.styles.css
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\scopedcss\projectbundle\RichGroup.bundle.scp.css
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.dll
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\refint\RichGroup.dll
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.pdb
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\RichGroup.genruntimeconfig.cache
+C:\Users\HT\Documents\Zalo Received Files\RichGroup\RichGroup\obj\Debug\net8.0\ref\RichGroup.dll

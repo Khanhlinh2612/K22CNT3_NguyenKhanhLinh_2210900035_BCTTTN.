@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|c:\\users\\ht\\documents\\zalo received files\\richgroup\\richgroup\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|solutionrelative:richgroup\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|c:\\users\\ht\\documents\\zalo received files\\richgroup\\richgroup\\views\\home\\duan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|solutionrelative:richgroup\\views\\home\\duan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|c:\\users\\ht\\documents\\zalo received files\\richgroup\\richgroup\\views\\home\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|solutionrelative:richgroup\\views\\home\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|c:\\users\\ht\\documents\\zalo received files\\richgroup\\richgroup\\views\\home\\codong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|solutionrelative:richgroup\\views\\home\\codong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|c:\\users\\ht\\documents\\zalo received files\\richgroup\\richgroup\\views\\home\\lienhe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|solutionrelative:richgroup\\views\\home\\lienhe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|c:\\users\\ht\\documents\\zalo received files\\richgroup\\richgroup\\views\\home\\tintuc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|solutionrelative:richgroup\\views\\home\\tintuc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|c:\\users\\ht\\documents\\zalo received files\\richgroup\\richgroup\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|solutionrelative:richgroup\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|c:\\users\\ht\\documents\\zalo received files\\richgroup\\richgroup\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|solutionrelative:richgroup\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|c:\\users\\ht\\documents\\zalo received files\\richgroup\\richgroup\\views\\home\\tuyendung.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|solutionrelative:richgroup\\views\\home\\tuyendung.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|c:\\users\\ht\\documents\\zalo received files\\richgroup\\richgroup\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F83E404F-7E4F-4840-8F42-5F90E12A3BAA}|RichGroup\\RichGroup.csproj|solutionrelative:richgroup\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\Detail.cshtml",
+              "RelativeDocumentMoniker": "RichGroup\\Views\\Home\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\Detail.cshtml",
+              "RelativeToolTip": "RichGroup\\Views\\Home\\Detail.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T05:22:11.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TinTuc.cshtml",
+              "DocumentMoniker": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\TinTuc.cshtml",
+              "RelativeDocumentMoniker": "RichGroup\\Views\\Home\\TinTuc.cshtml",
+              "ToolTip": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\TinTuc.cshtml",
+              "RelativeToolTip": "RichGroup\\Views\\Home\\TinTuc.cshtml",
+              "ViewState": "AQIAAFsAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T05:21:52.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LienHe.cshtml",
+              "DocumentMoniker": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\LienHe.cshtml",
+              "RelativeDocumentMoniker": "RichGroup\\Views\\Home\\LienHe.cshtml",
+              "ToolTip": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\LienHe.cshtml",
+              "RelativeToolTip": "RichGroup\\Views\\Home\\LienHe.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T05:21:20.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CoDong.cshtml",
+              "DocumentMoniker": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\CoDong.cshtml",
+              "RelativeDocumentMoniker": "RichGroup\\Views\\Home\\CoDong.cshtml",
+              "ToolTip": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\CoDong.cshtml",
+              "RelativeToolTip": "RichGroup\\Views\\Home\\CoDong.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T05:21:05.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DuAn.cshtml",
+              "DocumentMoniker": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\DuAn.cshtml",
+              "RelativeDocumentMoniker": "RichGroup\\Views\\Home\\DuAn.cshtml",
+              "ToolTip": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\DuAn.cshtml",
+              "RelativeToolTip": "RichGroup\\Views\\Home\\DuAn.cshtml",
+              "ViewState": "AQIAAGYAAAAAAAAAAAAuwH0AAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T05:19:31.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "RichGroup\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "RichGroup\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAIIBAAAAAAAAAAAuwJkBAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T05:16:45.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RichGroup\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RichGroup\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABMAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T05:11:54.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "RichGroup\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "RichGroup\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T03:32:29.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TuyenDung.cshtml",
+              "DocumentMoniker": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\TuyenDung.cshtml",
+              "RelativeDocumentMoniker": "RichGroup\\Views\\Home\\TuyenDung.cshtml",
+              "ToolTip": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\Home\\TuyenDung.cshtml",
+              "RelativeToolTip": "RichGroup\\Views\\Home\\TuyenDung.cshtml",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAswIQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T05:22:28.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "RichGroup\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\HT\\Documents\\Zalo Received Files\\RichGroup\\RichGroup\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "RichGroup\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T03:55:10.2Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

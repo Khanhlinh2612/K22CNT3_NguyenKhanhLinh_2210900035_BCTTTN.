@@ -1,0 +1,150 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tuyển dụng - Rich Group</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/css/style.css">
+</head>
+
+<body>
+
+    <div class="rich-top py-2">
+        <div class="container d-flex align-items-center justify-content-between">
+            <!-- Logo -->
+            <div class="d-flex align-items-center gap-3">
+                <img src="~/img/logo.png" class="rich-logo" alt="RICH">
+                <div class="rich-brand">
+                    <h6 class="mb-0">TẬP ĐOÀN RICH GROUP</h6>
+                    <small>Tỏa sáng muôn nơi - Vươn tầm cao mới</small>
+                </div>
+            </div>
+
+            <!-- Contact + Social -->
+            <div class="d-flex align-items-center gap-3">
+                <span class="fw-semibold text-primary">
+                    Call us: 046.253.7318
+                </span>
+                <a href="#" class="social"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg rich-nav">
+        <div class="container">
+            <a class="navbar-brand d-lg-none" href="#">
+                <img src="img/logo.png" height="40">
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#richMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="richMenu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Home/Index"><i class="fa fa-home"></i></a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="/Home/Index">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Home/DuAn">Dự án đầu tư</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Home/CoDong">Quan hệ cổ đông</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Home/TinTuc">Tin tức</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Home/TuyenDung">Tuyển dụng</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Home/LienHe">Liên hệ</a></li>
+                </ul>
+
+                <!-- Search -->
+                <form class="d-flex search-box">
+                    <input class="form-control" type="search" placeholder="Tìm kiếm">
+                    <button class="btn btn-search" type="submit">
+                        <i class="fa fa-search"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+   
+
+   @RenderBody()
+
+    <!-- FOOTER -->
+    <footer class="rich-footer">
+        <div class="container py-5">
+            <div class="row">
+
+                <!-- LOGO + INFO -->
+                <div class="col-lg-4 mb-4">
+                    <img src="img/logo.png" class="footer-logo mb-3" alt="RICH">
+                    <h6 class="fw-bold text-warning mb-2">TẬP ĐOÀN RICH GROUP</h6>
+                    <p class="mb-1">
+                        Địa chỉ: Tôn Thất Thuyết, Dịch Vọng Hậu, Cầu Giấy, Hà Nội
+                    </p>
+                    <p class="mb-1">
+                        Email: info@richgroup.vn
+                    </p>
+                    <p>
+                        Điện thoại: 0983 890 297
+                    </p>
+                </div>
+
+                <!-- GIỚI THIỆU -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="footer-title">GIỚI THIỆU VỀ CÔNG TY</h6>
+                    <ul class="footer-list">
+                        <li><a href="#">Giới thiệu chung</a></li>
+                        <li><a href="#">Ban lãnh đạo</a></li>
+                        <li><a href="#">Đơn vị thành viên</a></li>
+                        <li><a href="#">Đối tác của Rich Group</a></li>
+                        <li><a href="#">Ý nghĩa logo</a></li>
+                    </ul>
+                </div>
+
+                <!-- LĨNH VỰC -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="footer-title">CÁC LĨNH VỰC</h6>
+                    <ul class="footer-list">
+                        <li><a href="#">Giáo dục</a></li>
+                        <li><a href="#">Bất động sản</a></li>
+                        <li><a href="#">Thương mại</a></li>
+                        <li><a href="#">Công nghệ</a></li>
+                        <li><a href="#">Truyền thông</a></li>
+                    </ul>
+                </div>
+
+                <!-- TIN TỨC -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="footer-title">TIN TỨC</h6>
+                    <ul class="footer-list">
+                        <li><a href="#">Tin tức tập đoàn</a></li>
+                        <li><a href="#">Tin tức báo chí</a></li>
+                        <li><a href="#">Tin tức khác</a></li>
+                    </ul>
+
+                    <img src="img/bct.png" class="mt-3" height="70">
+                </div>
+
+            </div>
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom text-center">
+            COPYRIGHT © 2020 - TẬP ĐOÀN RICHGROUP
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
